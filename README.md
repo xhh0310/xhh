@@ -17,3 +17,15 @@
 - 内容充实、无大块空白；文字是主体，图是证据。
 - 交付前渲染成图逐页检查：空白、溢出、压字、主线是否清晰（眯眼/缩小测试）。
 - 证据口径写实：没验证的结论不写成已验证。
+
+## 学术论文写作 skills（academic-writing/）
+
+精选自 GitHub 开源仓库（MIT / Apache-2.0，版权归原作者）：
+
+- `chinese-academic-paper-writing` — 中文本科毕设写作规范，GB/T 7714、知网文献流程、去 AI 味质检（buhuikongpan/chinese-academic-paper-writing）
+- `research-paper-writing` — 论文写作方法论：一段一义、逆向提纲、主张—证据对齐（Master-cai/Research-Paper-Writing-Skills）
+- `verify-citations` / `verify-claims` — 引用核实与主张强度审查（ShaishavMaisuria/research-paper-lifecycle-skills）
+- `literature-review` / `draft-related-work` — 文献综述与相关工作
+- `write-abstract` / `polish-prose` — 摘要写作与学术润色
+- `assess-paper` / `simulate-reviewers` / `rehearse-qa` — 自评、模拟评审、答辩问答演练
+- `refactor-structure` — 论文结构重构诊断
